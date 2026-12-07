@@ -1,0 +1,20 @@
+# Environment variables (API Keys)
+.env
+backend/.env
+frontend/.env*
+
+# Python virtual environment & cache
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+
+# Node & Next.js build files
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# OS & Editor files
+.DS_Store
+.vscode/
